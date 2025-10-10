@@ -29,4 +29,16 @@
         "expirydate": "20-11-2025",
         "Allowoffline": false
     }
+    {
+        "device_id": "000c835ec6bfafc7",
+        "key": "BATAB",
+        "expirydate": "13-11-2025",
+        "Allowoffline": false
+    },
+    {
+        "device_id": "000c835ec6bfafc7",
+        "key": "GUNDA",
+        "expirydate": "29-11-2025",
+        "Allowoffline": false
+    }
 ]
